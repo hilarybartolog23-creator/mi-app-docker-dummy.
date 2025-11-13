@@ -1,0 +1,8 @@
+cd mi-app-docker
+git init
+git add .
+git commit -m "🐳 Agregué mi app y Dockerfile"
+git branch -M main
+
+git remote add origin
+https://github.com/tu-usuario/mi-app-docker-dummy.git
